@@ -1,0 +1,18 @@
+# requirements.txt
+
+# --- Core Deep Learning & NLP ---
+torch
+transformers
+datasets 
+scikit-learn
+
+# --- Data Handling ---
+pandas
+numpy
+polars
+
+# --- Frontend ---
+streamlit
+
+# --- Utilities ---
+tqdm
